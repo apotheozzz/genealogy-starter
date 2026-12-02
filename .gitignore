@@ -32,3 +32,11 @@ credentials.json
 .DS_Store
 Thumbs.db
 ~$*
+
+# Локальный Python runtime и проверки вложенного навыка
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/runtime/
+/test-output/
