@@ -1,0 +1,34 @@
+# Личное исследование храните отдельно от этого руководства.
+# Правила помогают при работе через Git, но не проверяют содержимое файлов.
+/my-family/
+/private/
+/working/
+/originals/
+/screenshots/
+/media/
+/exports/
+/backups/
+
+# Базы, выгрузки деревьев и архивы с семейными материалами
+*.gramps
+*.gpkg
+*.ged
+*.gedcom
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.zip
+*.7z
+*.rar
+
+# Локальные настройки и учётные данные
+.env
+.env.*
+credentials.json
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+~$*
